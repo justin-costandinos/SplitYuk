@@ -1,0 +1,6 @@
+@SplitYuk_HostAddress = http://localhost:5272
+
+GET {{SplitYuk_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
